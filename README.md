@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/taksyon/criticality/main
+<!-- https://raw.githubusercontent.com/taksyon/criticality-vscode-theme/main
 -->
 
 # Criticality
@@ -7,17 +7,17 @@ A color theme with a nuclear reactor vibe.
 
 ## Criticality Color
 
-![Criticality Color overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-color-hero.png)
+![Criticality Color overview](https://raw.githubusercontent.com/taksyon/criticality-vscode-theme/main/images/criticality-color-hero.png)
 
 ## Criticality Mono Red
 
-![Criticality Mono Red overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-hero-shot.png)
+![Criticality Mono Red overview](https://raw.githubusercontent.com/taksyon/criticality-vscode-theme/main/images/criticality-hero-shot.png)
 
 ## Screenshots
 
-![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/crit-color.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality-vscode-theme/main/images/crit-color.png)
 
-![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/crit-color-1.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality-vscode-theme/main/images/crit-color-1.png)
 
 ## Installation
 
@@ -79,7 +79,7 @@ Both variants share the same base:
 
 ## Feedback
 
-Found a token that looks wrong? [Open an issue](https://github.com/taksyon/criticality/issues) with a screenshot and, if you can, the output of **Developer: Inspect Editor Tokens and Scopes** for that token.
+Found a token that looks wrong? [Open an issue](https://github.com/taksyon/criticality-vscode-theme/issues) with a screenshot and, if you can, the output of **Developer: Inspect Editor Tokens and Scopes** for that token.
 
 ## License
 
