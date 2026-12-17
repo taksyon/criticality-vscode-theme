@@ -781,7 +781,8 @@
         },
         "operator": "#c3c9d6",
         "*.mutable": {
-            "underline": true
+            "bold": true,
+            "italic": true
         },
         "*.deprecated": {
             "strikethrough": true

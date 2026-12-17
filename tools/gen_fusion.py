@@ -433,7 +433,7 @@ def semantic(p, hc):
         "formatSpecifier": p["escape"],
         "comment": {"foreground": p["comment"], "italic": True},
         "operator": p["op"],
-        "*.mutable": {"underline": True},
+        "*.mutable": {"bold": True, "italic": True},
         "*.deprecated": {"strikethrough": True},
     }
 
