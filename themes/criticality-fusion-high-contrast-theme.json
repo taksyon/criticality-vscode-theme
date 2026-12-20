@@ -6,7 +6,7 @@
     "colors": {
         "foreground": "#f0f2f7",
         "descriptionForeground": "#c3c9d6",
-        "disabledForeground": "#a3aaba",
+        "disabledForeground": "#787f91",
         "errorForeground": "#ff8494",
         "focusBorder": "#a6f6ff",
         "contrastBorder": "#6c7385",

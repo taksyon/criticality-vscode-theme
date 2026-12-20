@@ -14,7 +14,7 @@ DARK = dict(
     widget="#14161c", line="#181a21", hover="#1a1c24", inactiveSel="#1f222b",
     border="#262a34", borderDim="#1a1c23",
     fg="#d0d5e0", fgBright="#f4f6fb", prop="#e3e7f0", desc="#8f97ab",
-    muted="#4c5367", comment="#767e95", op="#8a92a8", tabInactive="#737b90",
+    muted="#4c5367", disabled="#4c5367", comment="#767e95", op="#8a92a8", tabInactive="#737b90",
     # nuclear-science accents
     accent="#ff5fc8",      # tokamak plasma (deuterium Balmer glow)
     accentDim="#c94a9e",   # cooled plasma
@@ -41,7 +41,7 @@ HC = dict(
     line="#000000", hover="#00000066", inactiveSel="#ffffff1f",
     border="#9aa1b2", borderDim="#6c7385",
     fg="#f0f2f7", fgBright="#ffffff", prop="#ffffff", desc="#c3c9d6",
-    muted="#a3aaba", comment="#b0b8c8", op="#c3c9d6", tabInactive="#c3c9d6",
+    muted="#a3aaba", disabled="#787f91", comment="#b0b8c8", op="#c3c9d6", tabInactive="#c3c9d6",
     accent="#ff8ad8", accentDim="#f070c4", accentBtn="#a3297a",
     func="#8fd0ff", type="#8dffbe", string="#d9ceff", number="#ffe08a",
     numberDim="#f0c96a", corium="#ffa877", escape="#a6f6ff", ns="#b5d6bf",
@@ -61,7 +61,7 @@ def colors(p, hc):
     c = {
         "foreground": p["fg"],
         "descriptionForeground": p["desc"],
-        "disabledForeground": p["muted"],
+        "disabledForeground": p["disabled"],
         "errorForeground": p["error"],
         "focusBorder": p["focus"],
         "contrastBorder": p["borderDim"] if hc else "#00000000",
