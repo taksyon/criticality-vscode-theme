@@ -1,0 +1,24 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "Criticality comment tags",
+    "scopeName": "criticality.codetags.injection",
+    "injectionSelector": "L:comment",
+    "patterns": [
+        {
+            "name": "keyword.codetag.fixme.criticality",
+            "match": "(?<![\\w-])(?:FIXME|BUG|XXX)(?:\\([^)]*\\))?:?(?![\\w-])"
+        },
+        {
+            "name": "keyword.codetag.warning.criticality",
+            "match": "(?<![\\w-])(?:WARNING|WARN|HACK|SAFETY|DEPRECATED)(?:\\([^)]*\\))?:?(?![\\w-])"
+        },
+        {
+            "name": "keyword.codetag.todo.criticality",
+            "match": "(?<![\\w-])TODO(?:\\([^)]*\\))?:?(?![\\w-])"
+        },
+        {
+            "name": "keyword.codetag.note.criticality",
+            "match": "(?<![\\w-])(?:NOTE|INFO|IDEA|REVIEW)(?:\\([^)]*\\))?:?(?![\\w-])"
+        }
+    ]
+}

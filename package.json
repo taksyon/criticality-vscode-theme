@@ -67,6 +67,98 @@
                 "uiTheme": "hc-black",
                 "path": "./themes/criticality-fusion-high-contrast-theme.json"
             }
+        ],
+        "grammars": [
+            {
+                "scopeName": "criticality.codetags.injection",
+                "path": "./syntaxes/codetags.injection.json",
+                "injectTo": [
+                    "source.c",
+                    "source.cpp",
+                    "source.cpp.embedded.macro",
+                    "source.cuda-cpp",
+                    "source.objc",
+                    "source.objcpp",
+                    "source.rust",
+                    "source.go",
+                    "source.zig",
+                    "source.swift",
+                    "source.java",
+                    "source.kotlin",
+                    "source.cs",
+                    "source.fsharp",
+                    "source.dart",
+                    "source.js",
+                    "source.js.jsx",
+                    "source.ts",
+                    "source.tsx",
+                    "source.python",
+                    "source.ruby",
+                    "source.lua",
+                    "source.perl",
+                    "source.php",
+                    "text.html.php",
+                    "source.shell",
+                    "source.powershell",
+                    "source.nix",
+                    "source.makefile",
+                    "source.cmake",
+                    "source.dockerfile",
+                    "source.yaml",
+                    "source.toml",
+                    "source.ini",
+                    "source.json.comments",
+                    "source.css",
+                    "source.css.scss",
+                    "source.sql",
+                    "source.haskell",
+                    "source.elixir",
+                    "source.clojure",
+                    "source.r",
+                    "source.julia",
+                    "text.html.basic",
+                    "text.xml",
+                    "source.vue",
+                    "source.svelte",
+                    "source.glsl",
+                    "source.hlsl",
+                    "source.asm"
+                ]
+            },
+            {
+                "scopeName": "criticality.codetags.slash.injection",
+                "path": "./syntaxes/codetags.slash.injection.json",
+                "injectTo": [
+                    "source.rust",
+                    "source.cs",
+                    "source.dart",
+                    "source.json.comments",
+                    "source.fsharp"
+                ]
+            },
+            {
+                "scopeName": "criticality.codetags.hash.injection",
+                "path": "./syntaxes/codetags.hash.injection.json",
+                "injectTo": [
+                    "source.shell",
+                    "source.toml",
+                    "source.cmake"
+                ]
+            },
+            {
+                "scopeName": "criticality.codetags.dockerfile.injection",
+                "path": "./syntaxes/codetags.dockerfile.injection.json",
+                "injectTo": [
+                    "source.dockerfile"
+                ]
+            },
+            {
+                "scopeName": "criticality.codetags.nix.injection",
+                "path": "./syntaxes/codetags.nix.injection.json",
+                "injectTo": [
+                    "source.nix"
+                ]
+            }
         ]
     },
     "icon": "images/crit-128.png",

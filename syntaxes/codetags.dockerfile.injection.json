@@ -1,0 +1,20 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "Criticality comment tags: Dockerfile comments",
+    "comment": "Some grammars match a whole comment with one regex, which leaves no tokens inside it for the tag injection to target. These rules re-tokenize those comments as begin/end, outside strings and comments only, so the tags can be highlighted.",
+    "scopeName": "criticality.codetags.dockerfile.injection",
+    "injectionSelector": "L:source.dockerfile - comment - string",
+    "patterns": [
+        {
+            "comment": "Dockerfile comments only start at the beginning of a line.",
+            "name": "comment.line.number-sign",
+            "begin": "^[ \\t]*(#)",
+            "beginCaptures": {
+                "1": {
+                    "name": "punctuation.definition.comment"
+                }
+            },
+            "end": "$"
+        }
+    ]
+}

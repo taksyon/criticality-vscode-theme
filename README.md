@@ -29,6 +29,19 @@ A color theme with a nuclear reactor vibe.
 code --install-extension taksyon.criticality-theme
 ```
 
+## Comment tags
+
+Tags in comments are highlighted in bold, in every variant:
+
+| Tag                                               | Color (Color / Fusion)         |
+| ------------------------------------------------- | ------------------------------ |
+| `FIXME`, `BUG`, `XXX`                             | Error red                      |
+| `WARNING`, `WARN`, `HACK`, `SAFETY`, `DEPRECATED` | Warning amber / gold           |
+| `TODO`                                            | Coolant teal / plasma magenta  |
+| `NOTE`, `INFO`, `IDEA`, `REVIEW`                  | Info blue                      |
+
+Tags must be uppercase. An optional `(name)` and colon are included, as in `TODO(dylan):`. This works in most languages, including C, C++, Rust, Python, JS/TS, Go, shell, Nix, TOML, YAML and JSONC.
+
 ## Palette
 
 Both variants share the same base:

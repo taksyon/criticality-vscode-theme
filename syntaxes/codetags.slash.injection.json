@@ -1,0 +1,29 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "Criticality comment tags: // comments",
+    "comment": "Some grammars match a whole comment with one regex, which leaves no tokens inside it for the tag injection to target. These rules re-tokenize those comments as begin/end, outside strings and comments only, so the tags can be highlighted.",
+    "scopeName": "criticality.codetags.slash.injection",
+    "injectionSelector": "L:source.rust - comment - string, L:source.cs - comment - string, L:source.dart - comment - string, L:source.json.comments - comment - string, L:source.fsharp - comment - string",
+    "patterns": [
+        {
+            "name": "comment.line.documentation",
+            "begin": "(?:^[ \\t]+)?(?<![!%&+\\-.<=>?@^|/])(//[/!])(?!/)",
+            "beginCaptures": {
+                "1": {
+                    "name": "punctuation.definition.comment"
+                }
+            },
+            "end": "$"
+        },
+        {
+            "name": "comment.line.double-slash",
+            "begin": "(?:^[ \\t]+)?(?<![!%&+\\-.<=>?@^|/])(//)",
+            "beginCaptures": {
+                "1": {
+                    "name": "punctuation.definition.comment"
+                }
+            },
+            "end": "$"
+        }
+    ]
+}

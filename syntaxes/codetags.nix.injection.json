@@ -1,0 +1,24 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "Criticality comment tags: Nix block comments",
+    "comment": "Some grammars match a whole comment with one regex, which leaves no tokens inside it for the tag injection to target. These rules re-tokenize those comments as begin/end, outside strings and comments only, so the tags can be highlighted.",
+    "scopeName": "criticality.codetags.nix.injection",
+    "injectionSelector": "L:source.nix - comment - string",
+    "patterns": [
+        {
+            "name": "comment.block",
+            "begin": "/\\*",
+            "end": "\\*/",
+            "beginCaptures": {
+                "0": {
+                    "name": "punctuation.definition.comment"
+                }
+            },
+            "endCaptures": {
+                "0": {
+                    "name": "punctuation.definition.comment"
+                }
+            }
+        }
+    ]
+}

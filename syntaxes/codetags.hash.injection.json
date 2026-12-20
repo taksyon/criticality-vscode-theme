@@ -1,0 +1,20 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "Criticality comment tags: # comments",
+    "comment": "Some grammars match a whole comment with one regex, which leaves no tokens inside it for the tag injection to target. These rules re-tokenize those comments as begin/end, outside strings and comments only, so the tags can be highlighted.",
+    "scopeName": "criticality.codetags.hash.injection",
+    "injectionSelector": "L:source.shell - comment - string - meta.arithmetic, L:source.toml - comment - string, L:source.cmake - comment - string",
+    "patterns": [
+        {
+            "comment": "Not #! (shebang) or #[ (CMake bracket comment).",
+            "name": "comment.line.number-sign",
+            "begin": "(?:^|[ \\t]++)(#)(?![!\\[])",
+            "beginCaptures": {
+                "1": {
+                    "name": "punctuation.definition.comment"
+                }
+            },
+            "end": "$"
+        }
+    ]
+}

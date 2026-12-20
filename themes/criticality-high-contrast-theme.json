@@ -330,6 +330,46 @@
             }
         },
         {
+            "name": "Comment tags: FIXME, BUG, XXX",
+            "scope": [
+                "comment keyword.codetag.fixme"
+            ],
+            "settings": {
+                "foreground": "#ff8589",
+                "fontStyle": "bold"
+            }
+        },
+        {
+            "name": "Comment tags: WARNING, HACK, SAFETY",
+            "scope": [
+                "comment keyword.codetag.warning"
+            ],
+            "settings": {
+                "foreground": "#ffc857",
+                "fontStyle": "bold"
+            }
+        },
+        {
+            "name": "Comment tags: TODO",
+            "scope": [
+                "comment keyword.codetag.todo"
+            ],
+            "settings": {
+                "foreground": "#5cf2dc",
+                "fontStyle": "bold"
+            }
+        },
+        {
+            "name": "Comment tags: NOTE, INFO",
+            "scope": [
+                "comment keyword.codetag.note"
+            ],
+            "settings": {
+                "foreground": "#7cc4ff",
+                "fontStyle": "bold"
+            }
+        },
+        {
             "name": "Keywords and storage (accent)",
             "scope": [
                 "keyword",
