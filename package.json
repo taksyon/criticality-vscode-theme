@@ -58,6 +58,11 @@
                 "path": "./themes/criticality-high-contrast-theme.json"
             },
             {
+                "label": "Criticality High Contrast Black",
+                "uiTheme": "hc-black",
+                "path": "./themes/criticality-high-contrast-black-theme.json"
+            },
+            {
                 "label": "Criticality Fusion",
                 "uiTheme": "vs-dark",
                 "path": "./themes/criticality-fusion-theme.json"

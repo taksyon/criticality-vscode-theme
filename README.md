@@ -69,6 +69,8 @@ Both variants share the same base:
 | Brass           | `#c9a36b` | Namespaces, Rust lifetimes                     |
 | Yellowcake      | `#e6d49a` | Strings, Markdown code (replaces `#afd6ff`)    |
 
+**Criticality High Contrast Black** is Criticality High Contrast with every surface (editor, sidebar, panels, widgets, menus) set to pure black `#000000`, for OLED screens.
+
 **Criticality Fusion** is a separate palette built around a tokamak, on a graphite background instead of OLED black:
 
 | Name                | Hex       | Used for                                         |
