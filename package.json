@@ -2,7 +2,7 @@
     "name": "criticality-theme",
     "displayName": "Criticality",
     "description": "The reactor is critical! A radioactive dark theme for VS Code.",
-    "version": "1.3.2",
+    "version": "1.3.3",
     "publisher": "taksyon",
     "repository": {
         "type": "git",
